@@ -17,5 +17,5 @@
 | 6주차 | [프론트엔드 6주차.pdf](https://github.com/PArksEoNgsOU/ptu-likelion-14-fe-lecture/blob/main/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%206%EC%A3%BC%EC%B0%A8.pdf) | <!-- 주제 입력 --> |
 | 7주차 | [프론트엔드 7주차.pdf](https://github.com/PArksEoNgsOU/ptu-likelion-14-fe-lecture/blob/main/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%207%EC%A3%BC%EC%B0%A8.pdf) | <!-- 주제 입력 --> |
 
-## 안내 및 저작권
+## 안내
 - 본 저장소의 교안 및 설명은 직접 작성한 자료를 기준으로 정리했습니다.
